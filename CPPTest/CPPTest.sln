@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36511.14 d17.14
+VisualStudioVersion = 17.14.36511.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CPPTest", "CPPTest.vcxproj", "{99493D19-D121-422D-9116-357DF468B4FF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "StudyC", "StudyC", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "StudyC", "..\StudyC\StudyC.vcxproj", "{B1C72200-6207-4439-9501-C1B52021DA9C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,9 +25,20 @@ Global
 		{99493D19-D121-422D-9116-357DF468B4FF}.Release|x64.Build.0 = Release|x64
 		{99493D19-D121-422D-9116-357DF468B4FF}.Release|x86.ActiveCfg = Release|Win32
 		{99493D19-D121-422D-9116-357DF468B4FF}.Release|x86.Build.0 = Release|Win32
+		{B1C72200-6207-4439-9501-C1B52021DA9C}.Debug|x64.ActiveCfg = Debug|x64
+		{B1C72200-6207-4439-9501-C1B52021DA9C}.Debug|x64.Build.0 = Debug|x64
+		{B1C72200-6207-4439-9501-C1B52021DA9C}.Debug|x86.ActiveCfg = Debug|Win32
+		{B1C72200-6207-4439-9501-C1B52021DA9C}.Debug|x86.Build.0 = Debug|Win32
+		{B1C72200-6207-4439-9501-C1B52021DA9C}.Release|x64.ActiveCfg = Release|x64
+		{B1C72200-6207-4439-9501-C1B52021DA9C}.Release|x64.Build.0 = Release|x64
+		{B1C72200-6207-4439-9501-C1B52021DA9C}.Release|x86.ActiveCfg = Release|Win32
+		{B1C72200-6207-4439-9501-C1B52021DA9C}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B1C72200-6207-4439-9501-C1B52021DA9C} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {06C3EB6D-594E-47A6-8D65-7E0A7BE0FDE3}

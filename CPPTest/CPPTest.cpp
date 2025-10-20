@@ -14,7 +14,7 @@ struct Test {
 		using std::endl;
 		using std::cin;
 
-		int row = 3; // 헷갈리지 말자 row는 행, col은 열 행은 가로 개수, 열은 세로 개수
+		int row = 3; // 헷갈리지 말자 row는 행, col은 열 행은 가로줄의 개수, 열은 세로줄의 개수
 		int col = 5;
 		//int ptr_array[row][col] = { 0, }; // 이런 코드가 안됨. c++에서는 배열의 크기를 컴파일 타임에 알아야 함. 따라서 동적 할당을 해야 함 
 		size_t size_row = row * sizeof(int*);
